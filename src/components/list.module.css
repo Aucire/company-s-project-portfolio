@@ -1,0 +1,14 @@
+select{
+    border: 2px solid #755897;
+    height: 40px;
+    width: 50%;
+    color: white;
+    background: grey;
+    text-align: center;
+    padding-right: 20px;
+    font-size: 20px;
+    margin: 20px 0;
+    border-radius: 30px;
+    font-weight: 800;
+    font-family: var(--titlefont);
+}

@@ -1,0 +1,47 @@
+form label{
+    color: white;
+    font-size: 20px;
+    font-weight: 900;
+}
+form input{
+    margin: 10px 0 20px;
+    height: 35px;
+    width: 300px;
+    padding: 0 5px;
+    outline: none;
+    font-size: 20px;
+    font-weight: 900;
+    background-color: grey;
+    transition: 1.2s;
+}
+form input:hover{
+    transform: scale(1.05);
+}
+button{
+    background: transparent;
+    border: 2px solid rgb(202, 54, 0);
+    padding: 5px 10px;
+    color: rgb(175, 47, 0);
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 1.20s;
+    margin-bottom: 20px;
+}
+button:hover{
+    border: 2px solid orangered;
+    color: orangered;
+    transform: scale(1.20);
+    cursor: pointer;
+}
+p{
+    font-size: 40px;
+    color: white;
+    font-weight: 800;
+    font-family: var(--textfont);
+}
+span{
+    font-size: 25px;
+    color: grey;
+    font-weight: 600;
+    font-family: var(--titlefont);
+}

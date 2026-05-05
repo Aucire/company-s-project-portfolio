@@ -1,0 +1,31 @@
+
+:root {
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  width: 100%;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(0, 149, 255, 0.25), transparent 50%),
+    linear-gradient(rgba(0, 0, 255, 0.2) 2px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 255, 0.2) 2px, transparent 1px);
+  background-size: cover, 80px 80px, 80px 80px;
+}

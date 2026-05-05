@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Caveat:wght@400..700&family=Chewy&family=Satisfy&display=swap');
+
+:root {
+  --text: orangered;
+  --title: white;
+  --bg: #1f162b;
+  --border: #755897;
+  --titlefont:  "Chewy", system-ui;
+  --textfont: "Cause", cursive;
+}
+
+
+h1{
+  font-size: 60px;
+  font-weight: 900;
+  margin: 50px 0 20px 0;
+  color: var(--title);
+  font-family: var(--titlefont);
+}
+.main-card{
+  width: 80%;
+  min-height: 60svh;
+  backdrop-filter: blur(5px);
+  border-radius: 10px;
+  border: 3px solid var(--border);
+  margin: 50px auto;
+  padding: 25px;
+}
+h2{
+  margin: 0 0 15px;
+  font-size: 40px;
+  font-family: var(--titlefont);
+  color: var(--text);
+}
+#list{
+  border: 2px solid var(--border);
+  width: 80%;
+  min-height: 20svh;
+  margin: 20px auto;
+  border-radius: 5px;
+}
+.project-list ol{
+  list-style-position: inside;
+}
+.project-list li{
+  color: rgb(184, 184, 184);
+  font-size: 25px;
+  font-family: var(--titlefont);
+}
+.project-list p{
+  color: rgb(99, 99, 99);
+  font-size: 20px;
+  font-family: var(--textfont);
+  color: var(--text, 0.20)
+}
+
+#form{
+  border: 2px solid var(--border);
+  width: 80%;
+  min-height: 20svh;
+  margin: 20px auto;
+  border-radius: 5px;
+  padding: 20px;
+}
