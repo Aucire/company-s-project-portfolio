@@ -42,7 +42,10 @@ src/
     ├── Add.jsx              # Add new project form
     └── Dark.jsx             # Dark/light mode toggle
 ```
+##  Screenshots
 
+![Filter Feature](./src/assets/image1.png)
+![Add Project Feature](./src/assets/image2.png)
 ---
 
 ##  Getting Started
@@ -83,7 +86,7 @@ npm run dev
 
 ---
 
-## 🧩 Component Breakdown
+##  Component Breakdown
 
 ### `App.jsx`
 
@@ -184,7 +187,7 @@ React re-renders — new project appears in the list
 
 ---
 
-## 🛣️ Routing
+##  Routing
 
 | Path | Component | Description |
 |---|---|---|
