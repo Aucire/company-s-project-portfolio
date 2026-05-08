@@ -1,20 +1,27 @@
 import { useState } from "react"
-import "./add.module.css"
+import "./add.css"
 
 
-const Add =({addedProjects})=> {
+const Add = ({ addedProjects }) => {
 
     const [addedpro, setAddedpro] = useState("")
     const [addedCat, setAddedCat] = useState("")
     const [submit, setSubmit] = useState(false)
+    const [added, setAdded] = useState([])
 
-    const handleClick=()=>{
-        if(!addedCat || !addedpro){return}
+    const handleClick = () => {
+        if (!addedCat || !addedpro) { return }
         setSubmit(true);
-        addedProjects(addedCat,addedpro)
+        addedProjects(addedCat, addedpro)
+
+        setAdded([...added, { addedCat, addedpro }])
+
+
+        setAddedCat("")
+        setAddedpro("")
     }
 
-    return(
+    return (
         <>
             <h2>Add A Project To The Collection</h2>
             <form>
@@ -35,11 +42,14 @@ const Add =({addedProjects})=> {
             </form>
             <button onClick={handleClick}>Add Project</button>
 
-            {submit && (
-                <div>
+            {submit && added.length > 0 && (
+                <div id="add">
                     <h2>Added Project</h2>
-                    <p>{addedCat}</p>
-                    <span>{addedpro}</span>
+                    <ul>
+                        {added.map((pro,index)=> (
+                            <li key={index}>{pro.addedCat} : {pro.addedpro}</li>
+                        ))}
+                    </ul>
                 </div>
             )}
         </>

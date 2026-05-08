@@ -1,3 +1,10 @@
+.lists h3{
+    color: whitesmoke;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+}
+
 select{
     border: 2px solid #755897;
     height: 40px;
